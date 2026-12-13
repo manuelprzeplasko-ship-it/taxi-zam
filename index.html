@@ -95,10 +95,10 @@ button {
     </label>
 
     <select id="tariff">
-        <option value="1">Taryfa 1 (4 zł/km + 8 zł)</option>
-        <option value="2">Taryfa 2 (5 zł/km + 8 zł)</option>
-        <option value="3">Taryfa 3 (5 zł/km + 8 zł)</option>
-        <option value="4">Taryfa 4 BMW Premium (6 zł/km + 30 zł)</option>
+        <option value="1">Taryfa 1 (5 zł/km + 10 zł)</option>
+        <option value="2">Taryfa 2 (6 zł/km + 10 zł)</option>
+        <option value="3">Taryfa 3 (6 zł/km + 10 zł)</option>
+        <option value="4">Taryfa 4 BMW Premium (7 zł/km + 30 zł)</option>
     </select>
 
     <button onclick="calculateRoute()">OBLICZ KURS</button>
@@ -143,10 +143,10 @@ function calculateRoute() {
 
             let price = 0;
 
-            if (tariff == 1) price = distanceKm * 4 + 8;
-            if (tariff == 2) price = distanceKm * 5 + 8;
-            if (tariff == 3) price = distanceKm * 5 + 8;
-            if (tariff == 4) price = distanceKm * 6 + 30;
+            if (tariff == 1) price = distanceKm * 5 + 10;
+            if (tariff == 2) price = distanceKm * 6 + 10;
+            if (tariff == 3) price = distanceKm * 6 + 10;
+            if (tariff == 4) price = distanceKm * 7 + 30;
 
             document.getElementById("price").innerHTML =
                 "Cena: " + price.toFixed(2) + " zł (Orientacyjna)";
